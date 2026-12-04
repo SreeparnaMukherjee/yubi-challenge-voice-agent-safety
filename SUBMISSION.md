@@ -3,7 +3,7 @@
 **Candidate Name:** Sreeparna Mukherjee
 **Institution & Roll Identifier:** VIT AP University | 23BCE7960
 **GitHub Repository Link:** https://github.com/SreeparnaMukherjee/yubi-challenge-voice-agent-safety
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** 328547eb6ea59d9d1ed73f9fb506cf277a6ecd82 (code snapshot; the submitted commit differs only in this line)
 
 ## 1. Problem Definition
 Continuously audit autonomous voice agents at 100,000 calls/day for policy and safety breaches. Inputs are noisy ASR transcripts (digits spoken aloud); outputs must be trustworthy verdicts, a fleet-level health signal, and proof the auditor never silently fails.
