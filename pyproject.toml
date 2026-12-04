@@ -1,0 +1,11 @@
+[project]
+name = "voiceaudit"
+version = "1.0.0"
+description = "Deterministic safety and invariant auditor for autonomous voice agents (Yubi challenge, Problem 4)"
+requires-python = ">=3.12,<3.13"
+dependencies = []            # runtime is standard-library only: nothing to drift, nothing to pin
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+addopts = "-q"
